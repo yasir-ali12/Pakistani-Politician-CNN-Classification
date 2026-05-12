@@ -194,4 +194,4 @@ pip install torch torchvision timm matplotlib seaborn scikit-learn
 
 ## License
 
-Academic use only. ANN Semester Project.
+Academic use only. ANN Semester Project. 
